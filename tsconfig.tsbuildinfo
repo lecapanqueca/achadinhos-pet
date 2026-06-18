@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/config.ts","./src/main.tsx","./src/types.ts","./src/utils.ts","./src/components/footer.tsx","./src/components/formattedmessage.tsx","./src/components/header.tsx","./src/components/productform.tsx","./src/components/styleform.tsx","./src/components/whatsapppreview.tsx"],"version":"5.9.3"}
